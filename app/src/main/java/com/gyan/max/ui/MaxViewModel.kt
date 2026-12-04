@@ -59,18 +59,18 @@ class MaxViewModel(application: Application) : AndroidViewModel(application) {
                 settingsStore.replyAlerts,
                 settingsStore.dailyTips,
                 settingsStore.sendHistory
-            ) { name, modelId, theme, font, voiceReplies, voiceName, rate, alerts, tips, history ->
+            ) { values ->
                 MaxUiState(
-                    userName = name,
-                    defaultModelId = modelId,
-                    themeMode = theme,
-                    fontSize = font,
-                    voiceReplies = voiceReplies,
-                    voiceName = voiceName,
-                    speechRate = rate,
-                    replyAlerts = alerts,
-                    dailyTips = tips,
-                    sendHistory = history,
+                    userName = values[0] as String,
+                    defaultModelId = values[1] as String,
+                    themeMode = values[2] as String,
+                    fontSize = values[3] as String,
+                    voiceReplies = values[4] as Boolean,
+                    voiceName = values[5] as String?,
+                    speechRate = values[6] as Float,
+                    replyAlerts = values[7] as Boolean,
+                    dailyTips = values[8] as Boolean,
+                    sendHistory = values[9] as Boolean,
                     isLoading = false
                 )
             }.collect { combined ->
