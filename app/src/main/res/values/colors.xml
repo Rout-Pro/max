@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Black minimal palette. -->
+    <color name="black">#000000</color>
+    <color name="surface">#202020</color>
+    <color name="surface2">#292929</color>
+    <color name="line">#414141</color>
+    <color name="text_primary">#F7F7F7</color>
+    <color name="text_muted">#A4A4A4</color>
+    <color name="max_blue">#3767F5</color>
+    <color name="max_blue_soft">#9BB6FF</color>
+    <color name="danger">#EF5555</color>
+    <color name="white">#FFFFFF</color>
+</resources>
