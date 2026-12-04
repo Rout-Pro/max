@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Blue rounded tile with a white "M" lettermark, drawn as a filled path. -->
+    <path
+        android:fillColor="#3767F5"
+        android:pathData="M22,22h64v64H22z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,76V34h8l12,20l12,-20h8v42h-8V48l-9,15h-6l-9,-15v28z" />
+</vector>
